@@ -1,0 +1,54 @@
+DARKPULSE - CORRECT ONE-CLICK SETUP
+
+IMPORTANT FIX
+The launcher now uses its OWN folder instead of assuming C:\DarkPulse.
+So you can extract the complete project anywhere, for example:
+C:\DarkPulse\
+
+STEP 1 - START THE APPLICATION
+Double-click:
+START_DARKPULSE.bat
+
+It will:
+- create the local .venv on first launch
+- install requirements only when needed
+- train the local model if model.json is missing
+- start Flask in the background
+- wait for /api/health to respond
+- open the DarkPulse application automatically
+- avoid starting a duplicate backend if one is already running
+
+There is no need to open PowerShell.
+
+STEP 2 - INSTALL THE BROWSER EXTENSION (ONE TIME ONLY)
+Double-click:
+INSTALL_EXTENSION.bat
+
+A normal Chrome/Edge/Brave installation cannot silently install an unpacked local extension.
+This is a browser security restriction. You only do the following once:
+1. Enable Developer mode.
+2. Click Load unpacked.
+3. Select the browser-extension folder opened by the installer.
+4. Pin DarkPulse Security Monitor if desired.
+
+After installation, the extension runs in the background while the browser is running.
+It sends HTTP/HTTPS navigation URLs to the local DarkPulse API and creates a notification
+for high/critical risk events.
+
+STEP 3 - TEST
+1. Double-click START_DARKPULSE.bat.
+2. Log in or create an account.
+3. Keep the dashboard open.
+4. Open another browser tab.
+5. Browse a normal page first.
+6. Use a safe security-testing URL such as an AMTSO test page for demonstration.
+7. For a high-risk result, the extension can show a browser notification and in-page warning.
+8. Return to DarkPulse and see the event in Alerts/Threat Analysis.
+
+NO AUTO RELOAD
+The dashboard does not call location.reload().
+Background polling updates the current view in place. The user stays on the current page.
+
+REAL DATA
+Dashboard metrics come from SQLite and local telemetry. No random threat counts or fake global
+attack locations are generated. Controlled demo events are explicitly labelled.

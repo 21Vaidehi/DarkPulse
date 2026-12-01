@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "DarkPulse Security Monitor",
+  "version": "4.1.0",
+  "description": "DarkPulse browser protection: local URL risk analysis, warnings and high-risk interstitials.",
+  "permissions": [
+    "tabs",
+    "notifications",
+    "storage",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*",
+    "http://127.0.0.1:5000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "warning.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "DarkPulse Security Monitor",
+    "default_popup": "popup.html"
+  }
+}

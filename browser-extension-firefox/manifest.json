@@ -1,0 +1,33 @@
+{
+  "manifest_version": 2,
+  "name": "DarkPulse Security Monitor",
+  "version": "4.0.0",
+  "description": "Defensive URL monitoring companion for DarkPulse.",
+  "permissions": [
+    "tabs",
+    "notifications",
+    "storage",
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "warning.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_action": {
+    "default_title": "DarkPulse Security Monitor"
+  }
+}

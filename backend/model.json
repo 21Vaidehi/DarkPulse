@@ -1,0 +1,61 @@
+{
+  "model_version": "1.0",
+  "algorithm": "Logistic Regression",
+  "threshold": 0.5,
+  "features": [
+    "url_length",
+    "host_length",
+    "subdomains",
+    "is_https",
+    "suspicious_tokens",
+    "special_chars",
+    "encoded_chars",
+    "has_onion",
+    "numeric_host",
+    "path_depth"
+  ],
+  "mean": {
+    "url_length": 39.035714285714285,
+    "host_length": 21.964285714285715,
+    "subdomains": 0.75,
+    "is_https": 0.75,
+    "suspicious_tokens": 2.0357142857142856,
+    "special_chars": 1.2857142857142858,
+    "encoded_chars": 0.21428571428571427,
+    "has_onion": 0.0,
+    "numeric_host": 0.03571428571428571,
+    "path_depth": 1.0
+  },
+  "std": {
+    "url_length": 18.34682172331052,
+    "host_length": 10.946239219988959,
+    "subdomains": 0.82915619758885,
+    "is_https": 0.4330127018922193,
+    "suspicious_tokens": 2.211692029341577,
+    "special_chars": 1.8680995472317172,
+    "encoded_chars": 1.1134612334371354,
+    "has_onion": 1,
+    "numeric_host": 0.18557687223952257,
+    "path_depth": 1.0690449676496976
+  },
+  "weights": {
+    "url_length": 1.4668799324715198,
+    "host_length": 1.141661768954915,
+    "subdomains": 0.526955579722833,
+    "is_https": -1.231795397750156,
+    "suspicious_tokens": 2.038505806833376,
+    "special_chars": 1.4156574325319697,
+    "encoded_chars": 0.35830082245923417,
+    "has_onion": 0.0,
+    "numeric_host": 0.6977747708579596,
+    "path_depth": 0.16110177017570654
+  },
+  "bias": -0.6609586734725219,
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "samples": 28
+  }
+}

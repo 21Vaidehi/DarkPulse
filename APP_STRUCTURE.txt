@@ -1,0 +1,16 @@
+DARKPULSE PERSONAL CYBER DEFENSE
+
+START_DARKPULSE.bat            One-click startup (backend + native desktop window)
+INSTALL_DESKTOP_SHORTCUT.bat   Optional desktop shortcut with DarkPulse shield icon
+DarkPulse_icon.ico             Windows icon used by the app and shortcut
+assets/DarkPulse_icon.png      Source icon artwork
+native_app.py                  Standalone Tkinter desktop UI
+backend/                       Local Flask service, URL risk analysis, SQLite, telemetry
+browser-extension/             Chromium extension (manual one-time installation)
+browser-extension-firefox/     Firefox extension files
+frontend/                      Local web interface served by backend (not the primary UI)
+database/                      Local SQLite data, created at runtime
+logs                            darkpulse_launcher.log created by startup script
+
+This is defensive local monitoring software. It is not a full antivirus and should not be represented as one.
+Browser events require the extension to be installed and enabled. Only observed navigations are available; it cannot see unsubmitted searches, passwords, keystrokes, or encrypted page contents.
